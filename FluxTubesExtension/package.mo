@@ -6,7 +6,7 @@ package FluxTubesExtension "Extension of the Magnetic.FluxTubes package"
 
   annotation (preferredView="info",
     version="1.2.0", versionDate="2022-06-22",
-    uses(Modelica(version="4.0.0")), Icon(graphics={
+    uses(Modelica(version="4.1.0")), Icon(graphics={
     Polygon(
       origin={-3.75,0},
       fillColor={160,160,164},

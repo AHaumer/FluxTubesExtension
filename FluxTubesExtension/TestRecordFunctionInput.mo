@@ -97,7 +97,6 @@ package TestRecordFunctionInput "Test records as inputs of functions"
 
   end Material;
   annotation (preferredView="info",
-                     versionDate="2022-06-21",
   Documentation(info="<html>
 <p>
 The only purpose is to test usage of records as input for functions.
