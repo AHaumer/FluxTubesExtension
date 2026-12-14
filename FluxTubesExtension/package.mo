@@ -5,7 +5,7 @@ package FluxTubesExtension "Extension of the Magnetic.FluxTubes package"
   import Modelica.Constants.mu_0;
 
   annotation (preferredView="info",
-    version="1.2.1", versionDate="2026-12-14",
+    version="1.x.x dev", versionDate="2026-xx-xx",
     uses(Modelica(version="4.1.0")), Icon(graphics={
     Polygon(
       origin={-3.75,0},
