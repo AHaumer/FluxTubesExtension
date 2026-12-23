@@ -9,7 +9,7 @@ class ApproximationSoftMagnetic
 After in-depth investigation of literature, three possible approximations seem to be feasible:
 </p>
 
-<h4>Approximation according to Roschke <a href=\"modelica://FluxTubesExtension.UsersGuide.Literature\">[Ro00]</a></h4>
+<h4>Approximation according to Roschke <a href=\"modelica://FluxTubesExtension.UsersGuide.References\">[Ro00]</a></h4>
 <p>
 <img src=\"modelica://FluxTubesExtension/Resources/Images/eq_Roschke.png\" alt=\"Approximation acc. to Roschke\">
 </p>
@@ -20,7 +20,7 @@ This approximation includes the inflection point, i.e. it is very usefull to des
 However, calculating the parameters used in the approximation formula is a challenging nonlinear optimization problem.
 </p>
 
-<h4>Approximation according to Macfadyen et al. <a href=\"modelica://FluxTubesExtension.UsersGuide.Literature\">[Ma73]</a></h4>
+<h4>Approximation according to Macfadyen et al. <a href=\"modelica://FluxTubesExtension.UsersGuide.References\">[Ma73]</a></h4>
 <p>
 <img src=\"modelica://FluxTubesExtension/Resources/Images/eq_Macfadyen.png\" alt=\"Approximation acc. to Macfayden\">
 </p>

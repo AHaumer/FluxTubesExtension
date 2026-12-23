@@ -1,5 +1,5 @@
 within FluxTubesExtension.UsersGuide;
-class Literature "Literature"
+class References "References"
   extends Modelica.Icons.References;
 
   annotation (Documentation(info="<html>
@@ -133,4 +133,4 @@ class Literature "Literature"
 </ul>
 
 </html>"));
-end Literature;
+end References;
